@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dr. Maria Luné – Faculty Portfolio</title>
+<meta name="claude:search" content="Single-page academic portfolio for a college faculty member with sections for qualifications, experience, certifications, awards, seminars, publications, courses and contact. Sage green, cream and gold elegant design. Similar to a personal CV website.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Great+Vibes&family=Jost:wght@300;400;500&display=swap">
+<style>
+:root{--bg:#f7efe8;--card:#fffaf5;--ink:#2f3a2c;--muted:#6b7366;--green:#6f7a5d;--deep:#3a4631;--gold:#b08d57;--line:#e2d6c6;--onGreen:#f7efe8;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1d231a;--card:#262d22;--ink:#efe6d9;--muted:#b3b8a8;--green:#5d684d;--deep:#aab694;--gold:#c9a66b;--line:#3b4435}}
+:root[data-theme="dark"]{--bg:#1d231a;--card:#262d22;--ink:#efe6d9;--muted:#b3b8a8;--green:#5d684d;--deep:#aab694;--gold:#c9a66b;--line:#3b4435}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--bg);color:var(--ink);font-family:Jost,system-ui,sans-serif;font-weight:300;line-height:1.65}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:60px}
+.logo{font-family:"Cormorant Garamond",serif;font-size:32px;color:var(--gold)}
+.links{display:flex;gap:20px;font-size:11px;letter-spacing:.18em;text-transform:uppercase;overflow-x:auto}
+.links a{white-space:nowrap}.links a:hover{color:var(--gold)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;padding:50px 22px 40px}
+.script{font-family:"Great Vibes",cursive;color:var(--gold);font-size:34px}
+h1{font-size:clamp(46px,8vw,92px);line-height:.95;color:var(--deep)}
+.role{margin:16px 0;color:var(--gold);letter-spacing:.3em;font-size:12px;text-transform:uppercase}
+.hero p{max-width:420px;font-size:15px}
+.btn{display:inline-block;margin-top:22px;background:var(--green);color:#f7efe8;padding:13px 26px;font-size:11px;letter-spacing:.2em;text-transform:uppercase}
+.arch{position:relative;width:100%;max-width:360px;margin:0 auto;aspect-ratio:3/4;border:1px solid var(--gold);border-radius:999px 999px 0 0;padding:9px;cursor:pointer}
+.arch>div{width:100%;height:100%;border-radius:999px 999px 0 0;overflow:hidden;background:#aab49a;position:relative}
+.arch img,.arch svg{width:100%;height:100%;object-fit:cover;display:block}
+.hint{position:absolute;bottom:0;left:0;right:0;text-align:center;font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:#f7efe8;background:rgba(47,58,44,.55);padding:6px}
+.stats,.band{background:var(--green);color:#f7efe8}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);padding:22px}
+.stat{text-align:center;padding:4px 8px;border-left:1px solid rgba(255,255,255,.25)}
+.stat:first-child{border:0}
+.stat b{font-family:"Cormorant Garamond",serif;font-size:36px;font-weight:500;display:block;line-height:1.1}
+.stat span{font-size:10px;letter-spacing:.18em;text-transform:uppercase}
+section{padding:56px 0}
+.eyebrow{color:var(--gold);font-size:11px;letter-spacing:.3em;text-transform:uppercase}
+h2{font-size:38px;color:var(--deep);margin:2px 0 26px;line-height:1.15}
+.grid{display:grid;gap:18px}
+.g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}
+.card{background:var(--card);border:1px solid var(--line);padding:22px;color:var(--ink)}
+.card h3{font-size:22px;color:var(--deep);line-height:1.2}
+.meta{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}
+.card p{font-size:14px;color:var(--muted);margin-top:6px}
+.about{display:grid;grid-template-columns:1.4fr 1fr;gap:34px;align-items:center}
+.about p{margin-bottom:12px}
+.sign{font-family:"Great Vibes",cursive;font-size:36px;color:var(--gold)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--line);background:var(--card);padding:6px 14px;font-size:13px;border-radius:99px}
+.timeline{border-left:1px solid var(--gold);padding-left:24px;display:grid;gap:22px}
+.timeline .item{position:relative}
+.timeline .item::before{content:"";position:absolute;left:-30px;top:8px;width:11px;height:11px;border-radius:50%;background:var(--gold)}
+.timeline h3{color:var(--deep)}.timeline p{color:var(--muted);font-size:14px}
+.band h2,.band .eyebrow{color:#f7efe8}
+.band .card{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.22)}
+.band .card h3{color:#f7efe8}.band .card p{color:#e5dccd}.band .meta{color:#e8cf9d}
+.quote{font-size:24px;font-family:"Cormorant Garamond",serif;max-width:760px}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+.contact li{list-style:none;margin:8px 0}
+footer{background:#3a4631;color:#f7efe8;text-align:center;padding:20px;font-size:11px;letter-spacing:.14em;text-transform:uppercase}
+@media(max-width:760px){.hero,.about,.contact{grid-template-columns:1fr}.g2,.g3{grid-template-columns:1fr}.stats .wrap{grid-template-columns:repeat(2,1fr);row-gap:16px}.stat:nth-child(3){border:0}.arch{max-width:290px}h2{font-size:32px}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a class="logo" href="#top">M</a>
+<div class="links"><a href="#about">About</a><a href="#experience">Experience</a><a href="#certificates">Certificates</a><a href="#awards">Awards</a><a href="#seminars">Seminars</a><a href="#research">Research</a><a href="#contact">Contact</a></div></div></nav>
+
+<header class="wrap hero" id="top">
+<div>
+<div class="script">Hello, I’m</div>
+<h1>Dr. Maria<br>Luné</h1>
+<div class="role">Associate Professor · Computer Science</div>
+<p>I teach, mentor and research with one aim: helping students turn curiosity into capability and ideas into impact.</p>
+<a class="btn" href="#experience">View my work →</a>
+</div>
+<div class="arch" id="photoBox"><div>
+<svg id="ph" viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice"><rect width="300" height="400" fill="#aab49a"/><path d="M40 400c0-80 50-110 110-110s110 30 110 110z" fill="#f4ece2"/><path d="M125 285l25 60 25-60z" fill="#e6d8c6"/><rect x="132" y="235" width="36" height="55" rx="14" fill="#e3b99a"/><ellipse cx="150" cy="185" rx="52" ry="62" fill="#ecc3a4"/><path d="M96 185c-8-70 30-100 60-98 40 2 58 40 48 98-6-30-20-52-50-56-30 2-50 20-58 56z" fill="#3a2a22"/><path d="M96 180c-6 40 2 60 10 70-4-30 0-50 6-70z" fill="#3a2a22"/></svg>
+<div class="hint">Tap to add your photo</div></div></div>
+<input type="file" id="file" accept="image/*" hidden>
+</header>
+
+<div class="stats"><div class="wrap">
+<div class="stat"><b>12+</b><span>Years Teaching</span></div>
+<div class="stat"><b>35</b><span>Publications</span></div>
+<div class="stat"><b>20+</b><span>Seminars Given</span></div>
+<div class="stat"><b>500+</b><span>Students Mentored</span></div>
+</div></div>
+
+<section id="about"><div class="wrap about">
+<div><div class="eyebrow">About me</div><h2>Teacher, researcher, mentor</h2>
+<p>I’m an Associate Professor with over a decade of experience in higher education. My work blends rigorous academics with practical, industry-ready learning.</p>
+<p>I guide undergraduate projects, supervise research scholars and coordinate college-level academic programs. (Placeholder text: replace with your own story.)</p>
+<div class="sign">Maria Luné</div></div>
+<div class="card"><div class="meta">Quick facts</div>
+<p>Department: Computer Science</p><p>Employee ID: FAC-0000</p><p>Office: Block B, Room 204</p><p>Office hours: Mon–Fri, 2–4 PM</p></div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap grid g2">
+<div><div class="eyebrow">Education</div><h2>Qualifications</h2>
+<div class="timeline">
+<div class="item"><div class="meta">2016</div><h3>Ph.D. in Computer Science</h3><p>Sample University</p></div>
+<div class="item"><div class="meta">2010</div><h3>M.Tech in Software Engineering</h3><p>Sample Institute of Technology</p></div>
+<div class="item"><div class="meta">2008</div><h3>B.E. in Computer Science</h3><p>Sample Engineering College</p></div></div></div>
+<div><div class="eyebrow">Expertise</div><h2>Skills &amp; Subjects</h2>
+<div class="chips"><span class="chip">Machine Learning</span><span class="chip">Data Structures</span><span class="chip">Databases</span><span class="chip">Web Technologies</span><span class="chip">Python</span><span class="chip">Research Methods</span><span class="chip">Curriculum Design</span><span class="chip">Student Mentoring</span><span class="chip">Moodle / LMS</span></div>
+<h2 style="margin-top:34px">Courses Taught</h2>
+<div class="chips"><span class="chip">Artificial Intelligence</span><span class="chip">DBMS</span><span class="chip">Operating Systems</span><span class="chip">Software Engineering</span></div></div>
+</div></section>
+
+<section id="experience" class="band"><div class="wrap">
+<div class="eyebrow">Career</div><h2>Experience</h2>
+<div class="grid g3">
+<div class="card"><div class="meta">2021 – Present</div><h3>Associate Professor</h3><p>Sample College of Engineering. Teaching, research and academic coordination.</p></div>
+<div class="card"><div class="meta">2016 – 2021</div><h3>Assistant Professor</h3><p>Sample University. Handled UG and PG courses and project guidance.</p></div>
+<div class="card"><div class="meta">2012 – 2016</div><h3>Lecturer</h3><p>Sample Institute. Lab instruction and student counselling.</p></div>
+</div></div></section>
+
+<section id="certificates"><div class="wrap">
+<div class="eyebrow">Credentials</div><h2>Certificates</h2>
+<div class="grid g3">
+<div class="card"><div class="meta">2024</div><h3>Certified AI Educator</h3><p>Sample Learning Academy</p></div>
+<div class="card"><div class="meta">2022</div><h3>Cloud Computing Fundamentals</h3><p>Sample Online Platform</p></div>
+<div class="card"><div class="meta">2020</div><h3>Faculty Development Program</h3><p>National Teaching Council</p></div>
+</div></div></section>
+
+<section id="awards" class="band"><div class="wrap">
+<div class="eyebrow">Recognition</div><h2>Awards &amp; Honours</h2>
+<div class="grid g3">
+<div class="card"><div class="meta">2025</div><h3>Best Faculty Award</h3><p>Awarded by Sample College for outstanding teaching.</p></div>
+<div class="card"><div class="meta">2023</div><h3>Excellence in Research</h3><p>State Higher Education Council.</p></div>
+<div class="card"><div class="meta">2019</div><h3>Young Educator Award</h3><p>Sample Educators’ Association.</p></div>
+</div></div></section>
+
+<section id="seminars"><div class="wrap">
+<div class="eyebrow">Talks &amp; events</div><h2>Seminars, Workshops &amp; Conferences</h2>
+<div class="grid g2">
+<div class="card"><div class="meta">Keynote · 2025</div><h3>AI in Modern Classrooms</h3><p>National Conference on Education Technology, Sample City.</p></div>
+<div class="card"><div class="meta">Workshop · 2024</div><h3>Hands-on Machine Learning</h3><p>Two-day workshop for 120 students and faculty.</p></div>
+<div class="card"><div class="meta">Paper presented · 2023</div><h3>Adaptive Learning Systems</h3><p>International Conference on Computing, Sample Country.</p></div>
+<div class="card"><div class="meta">Attended · 2022</div><h3>Outcome-Based Education</h3><p>Faculty development seminar.</p></div>
+</div></div></section>
+
+<section id="research" class="band"><div class="wrap">
+<div class="eyebrow">Scholarship</div><h2>Research &amp; Publications</h2>
+<div class="grid g2">
+<div class="card"><div class="meta">Journal · 2025</div><h3>Predictive Models for Student Performance</h3><p>Journal of Applied Computing, Vol. 12.</p></div>
+<div class="card"><div class="meta">Conference · 2023</div><h3>Smart Attendance Using Computer Vision</h3><p>IEEE Conference Proceedings.</p></div>
+<div class="card"><div class="meta">Project · 2022</div><h3>Funded Research Grant</h3><p>Principal Investigator, Sample Funding Agency.</p></div>
+<div class="card"><div class="meta">Supervision</div><h3>5 Ph.D. · 40+ Projects</h3><p>Completed and ongoing student guidance.</p></div>
+</div></div></section>
+
+<section><div class="wrap grid g2">
+<div><div class="eyebrow">Service</div><h2>Academic Roles</h2>
+<div class="chips"><span class="chip">Head of Department</span><span class="chip">Exam Coordinator</span><span class="chip">IQAC Member</span><span class="chip">Placement Mentor</span><span class="chip">Journal Reviewer</span></div></div>
+<div><div class="eyebrow">Testimonial</div><h2>Student Voices</h2>
+<p class="quote">“Dr. Maria makes difficult concepts feel simple. Her guidance shaped my final-year project and my career.”</p>
+<p class="meta" style="margin-top:10px">— Sample Student, Batch of 2024</p></div>
+</div></section>
+
+<section id="contact" class="band"><div class="wrap contact">
+<div><div class="eyebrow">Get in touch</div><h2>Let’s collaborate</h2><p>Open to guest lectures, research collaboration and student mentoring.</p></div>
+<ul>
+<li>✉ maria.lune@college.edu</li><li>☎ +00 000 000 0000</li><li>⌖ Department of Computer Science, Sample College</li><li>in &nbsp;LinkedIn · Google Scholar · ResearchGate</li>
+</ul></div></section>
+
+<footer>© 2026 Dr. Maria Luné · Faculty Portfolio</footer>
+
+<script>
+var box=document.getElementById('photoBox'),f=document.getElementById('file');
+box.addEventListener('click',function(){f.click()});
+f.addEventListener('change',function(){
+var file=f.files&&f.files[0];if(!file)return;
+var r=new FileReader();
+r.onload=function(){var ph=document.getElementById('ph'),im=document.createElement('img');im.src=r.result;im.alt='Faculty photo';if(ph)ph.replaceWith(im);var h=box.querySelector('.hint');if(h)h.remove()};
+r.readAsDataURL(file)});
+</script>
+</body>
+</html>
