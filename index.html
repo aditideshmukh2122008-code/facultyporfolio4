@@ -27,6 +27,33 @@ p{color:var(--mute)}
 blockquote{font-size:28px;font-style:italic;max-width:38ch}
 footer{background:var(--em);border-top:1px solid var(--gold);padding:60px 0 30px}footer a:hover{color:var(--gold)}
 @media(max-width:560px){.tl li{grid-template-columns:1fr;gap:4px}}
+/* Back to Top Button */
+#backToTop {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 45px;
+    height: 45px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    font-size: 26px;
+    cursor: pointer;
+    display: none;
+    z-index: 9999;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+#backToTop:hover {
+    background: #1e40af;
+    transform: translateY(-4px);
+}
+
+html {
+    scroll-behavior: smooth;
+}
 </style></head><body>
 <nav><a class="logo" href="#top">AS</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#research">Research</a><a href="#certificates">Certificates</a><a href="#awards">Awards</a><a href="#seminars">Seminars</a><a href="#contact">Contact</a></nav>
 <header id="top"><!-- Replace the photo: change the src below --><img src="photo.svg" alt="Illustrated portrait of the faculty member">
@@ -34,8 +61,24 @@ footer{background:var(--em);border-top:1px solid var(--gold);padding:60px 0 30px
 <main><section id="about" class="alt"><div class="w"><h2>About me</h2><p class="lead">I am a teacher and researcher with 12 years in computer science education. I believe students learn best by building real things, asking questions freely and getting honest feedback.</p><div class="st"><p><b>12+</b>Years teaching</p><p><b>28</b>Research papers</p><p><b>45</b>Projects guided</p><p><b>18</b>Certificates</p></div><p class="sk"><span>Artificial intelligence</span><span>Data science</span><span>Database systems</span><span>Python</span><span>Curriculum design</span><span>Student mentoring</span></p></div></section><section id="experience" class=""><div class="w"><h2>Experience</h2><ul class="tl"><li><b>2021 – Now</b><div><h3>Associate Professor</h3><p>Department of Computer Science, Greenfield College. Teaches postgraduate courses and coordinates the research cell.</p></div></li><li><b>2017 – 2021</b><div><h3>Assistant Professor</h3><p>Riverside Institute of Technology. Set up the data science lab.</p></div></li><li><b>2014 – 2017</b><div><h3>Lecturer</h3><p>City Degree College. Taught programming and database courses.</p></div></li></ul></div></section><section id="education" class="alt"><div class="w"><h2>Education</h2><ul class="tl"><li><b>2020</b><div><h3>PhD in Computer Science</h3><p>National University. Thesis on machine learning for early detection of learning gaps.</p></div></li><li><b>2014</b><div><h3>M.Tech, Computer Science</h3><p>State Technical University, first class with distinction.</p></div></li><li><b>2012</b><div><h3>B.Tech, Information Technology</h3><p>State Technical University.</p></div></li></ul></div></section><section id="courses" class=""><div class="w"><h2>Courses I teach</h2><div class="g"><article><h3>Machine Learning</h3><p>Theory, lab work and a final project.</p><small>MCA, Semester 3</small></article><article><h3>Database Management</h3><p>Design, SQL and real case studies.</p><small>BCA, Semester 4</small></article><article><h3>Python Programming</h3><p>From basics to small applications.</p><small>BCA, Semester 1</small></article></div></div></section><section id="research" class="alt"><div class="w"><h2>Research and publications</h2><ul class="tl"><li><b>2026</b><div><h3>Predicting student performance with explainable AI</h3><p>Journal of Educational Computing (sample entry)</p></div></li><li><b>2024</b><div><h3>A lightweight model for attendance analytics</h3><p>International Conference on Smart Learning (sample entry)</p></div></li><li><b>2023</b><div><h3>Foundations of Data Science: A Lab Manual</h3><p>Book, Campus Press (sample entry)</p></div></li><li><b>2022</b><div><h3>Research grant: ₹4.5 lakh</h3><p>Principal investigator, early-warning system for at-risk students.</p></div></li></ul></div></section><section id="certificates" class=""><div class="w"><h2>Certificates</h2><div class="g"><article><h3>Advanced Machine Learning</h3><p>Online Learning Academy</p><small>2025</small></article><article><h3>Outcome Based Education</h3><p>Faculty Development Centre</p><small>2024</small></article><article><h3>Cloud Computing Fundamentals</h3><p>Tech Skills Institute</p><small>2023</small></article><article><h3>Research Methodology</h3><p>National Training Council</p><small>2022</small></article><article><h3>Cyber Security Basics</h3><p>Digital Safety Forum</p><small>2021</small></article><article><h3>Online Teaching Tools</h3><p>Educators Network</p><small>2020</small></article></div></div></section><section id="awards" class="alt"><div class="w"><h2>Awards and honours</h2><ul class="tl"><li><b>2025</b><div><h3>Best Teacher Award</h3><p>Greenfield College, based on student and peer feedback.</p></div></li><li><b>2023</b><div><h3>Best Paper Award</h3><p>International Conference on Smart Learning.</p></div></li><li><b>2019</b><div><h3>Young Researcher Recognition</h3><p>State Science Forum.</p></div></li></ul></div></section><section id="seminars" class=""><div class="w"><h2>Seminars and workshops</h2><ul class="tl"><li><b>Mar 2026</b><div><h3>Speaker: AI in the classroom</h3><p>National Seminar on Digital Education, Pune.</p></div></li><li><b>Nov 2025</b><div><h3>Organiser: Python bootcamp</h3><p>Three-day workshop for 120 students.</p></div></li><li><b>Jul 2025</b><div><h3>Participant: Faculty Development Programme</h3><p>One week on emerging technologies.</p></div></li><li><b>Jan 2024</b><div><h3>Resource person: Research writing</h3><p>Workshop for postgraduate scholars.</p></div></li></ul></div></section><section id="service" class="alt"><div class="w"><h2>Memberships and service</h2><div class="g"><article><h3>Professional bodies</h3><p>Member of a national computer society and an engineering teachers’ association.</p><small>Since 2018</small></article><article><h3>College roles</h3><p>IQAC member, research cell coordinator and placement mentor.</p><small>Current</small></article><article><h3>Community</h3><p>Free digital literacy classes for local school teachers.</p><small>Every summer</small></article></div></div></section><section id="words" class=""><div class="w"><h2>What students say</h2><blockquote>“Ma’am explains difficult ideas with simple examples and always has time for our doubts. Her project guidance gave me the confidence to face interviews.”<small>Rahul Verma, MCA 2025 (sample)</small></blockquote></div></section></main>
 <footer id="contact"><div class="w"><h2>Let’s connect</h2><p>Open to research collaboration, guest lectures and student mentoring.</p><p style="margin-top:18px"><a href="mailto:ananya.sharma@example.edu">ananya.sharma@example.edu</a><br>+91 00000 00000<br>Room 204, Computer Science Block, Greenfield College<br>Office hours: Monday to Friday, 2 pm to 4 pm</p><small style="margin-top:40px">© 2026 Dr. Ananya Sharma. Sample details for demonstration.</small></div><div class="developer-credit">
     <p>Designed & Developed by</p>
-    <a href="https://adipotfolio-tk78.vercel.app" target="_blank">
-    Aditi Deshmukh
+    <a href="https://dypcoeiincubationcentre.com/index.html" target="_blank">
+    Incubation Center, DYPCOEI
     </a>
-    <p>Dr.D.Y.Patil College of Engineering | B.Tech AI & DS</p>
-</div></footer></body></html>
+</div></footer><button id="backToTop" title="Back to Top">↑</button><script>
+const backToTop = document.getElementById("backToTop");
+
+window.addEventListener("scroll", function() {
+    if (window.scrollY > 300) {
+        backToTop.style.display = "block";
+    } else {
+        backToTop.style.display = "none";
+    }
+});
+
+backToTop.addEventListener("click", function() {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+});
+</script></body></html>
