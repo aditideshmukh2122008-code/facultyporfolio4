@@ -12,7 +12,13 @@ nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;background:var(-
 .logo{color:var(--gold);font-size:24px;margin-right:auto}nav a:hover{color:var(--gold)}
 body:before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:12}
 header{background:radial-gradient(circle at 70% 30%,#14412f,var(--bg) 70%);text-align:center;padding-bottom:40px}
-header img{display:block;width:100%;max-width:620px;margin:auto;-webkit-mask-image:linear-gradient(#000 65%,transparent);mask-image:linear-gradient(#000 65%,transparent)}
+header img{display:block;
+    width:100%;
+    max-width:350px;
+    height:350px;
+    object-fit:cover;
+    margin:auto;
+    border-radius:10px;}
 h1{font-size:clamp(46px,11vw,120px);position:relative;margin-top:-60px;background:linear-gradient(100deg,#8c6a30,#f0d79a,#a8813d);-webkit-background-clip:text;background-clip:text;color:transparent}
 header p{padding:0 20px;color:var(--mute)}
 .btn{display:inline-block;border:1px solid var(--gold);color:var(--gold);padding:9px 24px;margin:20px 6px 0}.btn:hover{background:var(--gold);color:var(--bg)}
